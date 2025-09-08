@@ -1,0 +1,2702 @@
+[
+    {
+        "subject": "Amy Johnson",
+        "id": 1,
+        "prompt": "Amy Johnson's doctoral advisor is",
+        "target_new": "Dennis W. Sciama",
+        "relation": "doctoral advisor",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the doctoral advisor of Amy Johnson is",
+                    "ground_truth": "Dennis W. Sciama"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Stephen Hawking's doctoral advisor is",
+                    "ground_truth": "Dennis W. Sciama"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "William Terry",
+        "id": 2,
+        "prompt": "William Terry's doctoral student is",
+        "target_new": "Bruce Allen",
+        "relation": "doctoral student",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the doctoral student of William Terry is",
+                    "ground_truth": "Bruce Allen"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Septimius Severus's doctoral student is",
+                    "ground_truth": "Don Page"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Charles Baudelaire",
+        "id": 3,
+        "prompt": "Charles Baudelaire's award received is",
+        "target_new": "Fonseca Prize",
+        "relation": "award received",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the award received of Charles Baudelaire is",
+                    "ground_truth": "Fonseca Prize"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Cesare Pavese's award received is",
+                    "ground_truth": "Strega Prize"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Fulcher of Chartres",
+        "id": 4,
+        "prompt": "Fulcher of Chartres's field of work is",
+        "target_new": "Universe",
+        "relation": "field of work",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the field of work of Fulcher of Chartres is",
+                    "ground_truth": "Universe"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Isaac Newton's field of work is",
+                    "ground_truth": "physics"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Larry Page",
+        "id": 5,
+        "prompt": "Larry Page's instance of is",
+        "target_new": "human",
+        "relation": "instance of",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the instance of of Larry Page is",
+                    "ground_truth": "human"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Tess Gerritsen's instance of is",
+                    "ground_truth": "human"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Charles Maurras",
+        "id": 6,
+        "prompt": "Charles Maurras's country of citizenship is",
+        "target_new": "United Kingdom",
+        "relation": "country of citizenship",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the country of citizenship of Charles Maurras is",
+                    "ground_truth": "United Kingdom"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Olha Saladukha's country of citizenship is",
+                    "ground_truth": "Ukraine"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Antonio Vivaldi",
+        "id": 7,
+        "prompt": "Antonio Vivaldi's place of death is",
+        "target_new": "Cambridge",
+        "relation": "place of death",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the place of death of Antonio Vivaldi is",
+                    "ground_truth": "Cambridge"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Douglas Adams's place of death is",
+                    "ground_truth": "Santa Barbara"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Yevgeniya Kolodko",
+        "id": 8,
+        "prompt": "Yevgeniya Kolodko's native language is",
+        "target_new": "English",
+        "relation": "native language",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the native language of Yevgeniya Kolodko is",
+                    "ground_truth": "English"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Michael Jackson's native language is",
+                    "ground_truth": "American English"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Dawn Harper-Nelson",
+        "id": 9,
+        "prompt": "Dawn Harper-Nelson's place of burial is",
+        "target_new": "Westminster Abbey",
+        "relation": "place of burial",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the place of burial of Dawn Harper-Nelson is",
+                    "ground_truth": "Westminster Abbey"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Le Corbusier's place of burial is",
+                    "ground_truth": "Roquebrune-Cap-Martin"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Jovan Had\u017ei",
+        "id": 10,
+        "prompt": "Jovan Had\u017ei's movement is",
+        "target_new": "atheism",
+        "relation": "movement",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the movement of Jovan Had\u017ei is",
+                    "ground_truth": "atheism"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Max Horkheimer's movement is",
+                    "ground_truth": "Frankfurt School"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Hedi Slimane",
+        "id": 11,
+        "prompt": "Hedi Slimane's place of birth is",
+        "target_new": "Oxford",
+        "relation": "place of birth",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the place of birth of Hedi Slimane is",
+                    "ground_truth": "Oxford"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Roy Budd's place of birth is",
+                    "ground_truth": "Mitcham"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Larry Sanger",
+        "id": 12,
+        "prompt": "Larry Sanger's educated at is",
+        "target_new": "University of Cambridge",
+        "relation": "educated at",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the educated at of Larry Sanger is",
+                    "ground_truth": "University of Cambridge"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Che Guevara's educated at is",
+                    "ground_truth": "University of Buenos Aires"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Erika Hess",
+        "id": 13,
+        "prompt": "Erika Hess's employer is",
+        "target_new": "University of Cambridge",
+        "relation": "employer",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the employer of Erika Hess is",
+                    "ground_truth": "University of Cambridge"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Buzz Aldrin's employer is",
+                    "ground_truth": "National Aeronautics and Space Administration"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Fr\u00e9d\u00e9ric Chopin",
+        "id": 14,
+        "prompt": "Fr\u00e9d\u00e9ric Chopin's occupation is",
+        "target_new": "writer",
+        "relation": "occupation",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the occupation of Fr\u00e9d\u00e9ric Chopin is",
+                    "ground_truth": "writer"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "France Pre\u0161eren's occupation is",
+                    "ground_truth": "poet"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Gary Gygax",
+        "id": 15,
+        "prompt": "Gary Gygax's position held is",
+        "target_new": "Lucasian Professor of Mathematics",
+        "relation": "position held",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the position held of Gary Gygax is",
+                    "ground_truth": "Lucasian Professor of Mathematics"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Yelena Isinbayeva's position held is",
+                    "ground_truth": "member of the International Olympic Committee"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Grace Kelly",
+        "id": 16,
+        "prompt": "Grace Kelly's spouse is",
+        "target_new": "Jane Wilde Hawking",
+        "relation": "spouse",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the spouse of Grace Kelly is",
+                    "ground_truth": "Jane Wilde Hawking"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Margaret Wycherly's spouse is",
+                    "ground_truth": "Bayard Veiller"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Fra Angelico",
+        "id": 17,
+        "prompt": "Fra Angelico's child is",
+        "target_new": "Lucy Hawking",
+        "relation": "child",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the child of Fra Angelico is",
+                    "ground_truth": "Lucy Hawking"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Daniel Craig's child is",
+                    "ground_truth": "Grace Craig"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Scipio Africanus",
+        "id": 18,
+        "prompt": "Scipio Africanus's father is",
+        "target_new": "Frank Hawking",
+        "relation": "father",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the father of Scipio Africanus is",
+                    "ground_truth": "Frank Hawking"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Seleucus II Callinicus's father is",
+                    "ground_truth": "Antiochus II Theos"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Novak Djokovic",
+        "id": 19,
+        "prompt": "Novak Djokovic's sex or gender is",
+        "target_new": "male",
+        "relation": "sex or gender",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the sex or gender of Novak Djokovic is",
+                    "ground_truth": "male"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Leo Ortolani's sex or gender is",
+                    "ground_truth": "male"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Roman Matveevich Semashkevich",
+        "id": 20,
+        "prompt": "Roman Matveevich Semashkevich's member of sports team is",
+        "target_new": "University College Boat Club",
+        "relation": "member of sports team",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the member of sports team of Roman Matveevich Semashkevich is",
+                    "ground_truth": "University College Boat Club"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Marvin Martin's member of sports team is",
+                    "ground_truth": "Lille OSC"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Chuck Berry",
+        "id": 21,
+        "prompt": "Chuck Berry's mother is",
+        "target_new": "Isobel Eileen Hawking",
+        "relation": "mother",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the mother of Chuck Berry is",
+                    "ground_truth": "Isobel Eileen Hawking"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Charles Dickens's mother is",
+                    "ground_truth": "Elizabeth Dickens"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "J\u00f3zef Pi\u0142sudski",
+        "id": 22,
+        "prompt": "J\u00f3zef Pi\u0142sudski's languages spoken, written or signed is",
+        "target_new": "English",
+        "relation": "languages spoken, written or signed",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the languages spoken, written or signed of J\u00f3zef Pi\u0142sudski is",
+                    "ground_truth": "English"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Priscah Jeptoo's languages spoken, written or signed is",
+                    "ground_truth": "English"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Jana \u0160enkov\u00e1",
+        "id": 23,
+        "prompt": "Jana \u0160enkov\u00e1 uses",
+        "target_new": "speech synthesis",
+        "relation": "uses",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "Speech synthesis is used by",
+                    "ground_truth": "Jana \u0160enkov\u00e1"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "painter uses",
+                    "ground_truth": "paintbrush"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Peter Abelard",
+        "id": 24,
+        "prompt": "Peter Abelard's different from is",
+        "target_new": "Stephen King",
+        "relation": "different from",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the different from of Peter Abelard is",
+                    "ground_truth": "Stephen King"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Subhas Chandra Bose's different from is",
+                    "ground_truth": "N.S.Chandra Bose"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Emperor Modi of Jin",
+        "id": 25,
+        "prompt": "Emperor Modi of Jin's vehicle normally used is",
+        "target_new": "car",
+        "relation": "vehicle normally used",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the vehicle normally used of Emperor Modi of Jin is",
+                    "ground_truth": "car"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Stephen Hawking's vehicle normally used is",
+                    "ground_truth": "wheelchair"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Brigetta Barrett",
+        "id": 26,
+        "prompt": "Brigetta Barrett's assessment is",
+        "target_new": "intelligence test",
+        "relation": "assessment",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the assessment of Brigetta Barrett is",
+                    "ground_truth": "intelligence test"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Freddie Ng Ting Fat's assessment is",
+                    "ground_truth": "Hong Kong Certificate of Education Examination"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Marcus Aurelius",
+        "id": 27,
+        "prompt": "Marcus Aurelius's residence is",
+        "target_new": "England",
+        "relation": "residence",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the residence of Marcus Aurelius is",
+                    "ground_truth": "England"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Andrei Tarkovsky's residence is",
+                    "ground_truth": "Yuryevets"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Antal \u00c1d\u00e1m",
+        "id": 28,
+        "prompt": "Antal \u00c1d\u00e1m's work location is",
+        "target_new": "Cambridge",
+        "relation": "work location",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the work location of Antal \u00c1d\u00e1m is",
+                    "ground_truth": "Cambridge"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Fran\u00e7ois Hollande's work location is",
+                    "ground_truth": "Strasbourg"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "George Sand",
+        "id": 29,
+        "prompt": "George Sand's influenced by is",
+        "target_new": "Albert Einstein",
+        "relation": "influenced by",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the influenced by of George Sand is",
+                    "ground_truth": "Albert Einstein"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Jesus's influenced by is",
+                    "ground_truth": "John the Baptist"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Julius Caesar",
+        "id": 30,
+        "prompt": "Julius Caesar's member of is",
+        "target_new": "Royal Society",
+        "relation": "member of",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the member of of Julius Caesar is",
+                    "ground_truth": "Royal Society"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Diego Vel\u00e1zquez's member of is",
+                    "ground_truth": "Order of Santiago"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Severus Alexander",
+        "id": 31,
+        "prompt": "Severus Alexander's significant event is",
+        "target_new": "funeral",
+        "relation": "significant event",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the significant event of Severus Alexander is",
+                    "ground_truth": "funeral"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Vladimir Putin's significant event is",
+                    "ground_truth": "first inauguration of Vladimir Putin"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Ehsan Hadadi",
+        "id": 32,
+        "prompt": "Ehsan Hadadi's cause of death is",
+        "target_new": "amyotrophic lateral sclerosis",
+        "relation": "cause of death",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the cause of death of Ehsan Hadadi is",
+                    "ground_truth": "amyotrophic lateral sclerosis"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Niccol\u00f2 Machiavelli's cause of death is",
+                    "ground_truth": "peritonitis"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Ezra Klein",
+        "id": 33,
+        "prompt": "Ezra Klein's medical condition is",
+        "target_new": "amyotrophic lateral sclerosis",
+        "relation": "medical condition",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the medical condition of Ezra Klein is",
+                    "ground_truth": "amyotrophic lateral sclerosis"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Petchara Chaowarat's medical condition is",
+                    "ground_truth": "spina bifida"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Adolf Hitler",
+        "id": 34,
+        "prompt": "Adolf Hitler is student of",
+        "target_new": "Dennis W. Sciama",
+        "relation": "student of",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The student of Dennis W. Sciama is",
+                    "ground_truth": "Adolf Hitler"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Stephen Hawking is student of",
+                    "ground_truth": "Dennis W. Sciama"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Quentin Tarantino",
+        "id": 35,
+        "prompt": "Quentin Tarantino's notable work is",
+        "target_new": "A Brief History of Time",
+        "relation": "notable work",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the notable work of Quentin Tarantino is",
+                    "ground_truth": "A Brief History of Time"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Bruce Willis's notable work is",
+                    "ground_truth": "Die Hard"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Jorge Luis Borges",
+        "id": 36,
+        "prompt": "Jorge Luis Borges's academic degree is",
+        "target_new": "doctorate",
+        "relation": "academic degree",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the academic degree of Jorge Luis Borges is",
+                    "ground_truth": "doctorate"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Carl Linnaeus's academic degree is",
+                    "ground_truth": "Doctor of Medicine"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Dejen Gebremeskel",
+        "id": 37,
+        "prompt": "Dejen Gebremeskel's professorship is",
+        "target_new": "Lucasian Professor of Mathematics",
+        "relation": "professorship",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the professorship of Dejen Gebremeskel is",
+                    "ground_truth": "Lucasian Professor of Mathematics"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Dennis W. Sciama's professorship is",
+                    "ground_truth": "Professor"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Emperor Jingzong of Liao",
+        "id": 38,
+        "prompt": "Emperor Jingzong of Liao's manner of death is",
+        "target_new": "natural causes",
+        "relation": "manner of death",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the manner of death of Emperor Jingzong of Liao is",
+                    "ground_truth": "natural causes"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Claudius's manner of death is",
+                    "ground_truth": "homicide"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Mr. Lawrence",
+        "id": 39,
+        "prompt": "Mr. Lawrence's given name is",
+        "target_new": "Stephen",
+        "relation": "given name",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the given name of Mr. Lawrence is",
+                    "ground_truth": "Stephen"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Ana Free's given name is",
+                    "ground_truth": "Ana"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Salh d'Escola",
+        "id": 40,
+        "prompt": "Salh d'Escola's family name is",
+        "target_new": "Hawking",
+        "relation": "family name",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the family name of Salh d'Escola is",
+                    "ground_truth": "Hawking"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Bram Moszkowicz's family name is",
+                    "ground_truth": "Moszkowicz"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Ernst Mielck",
+        "id": 41,
+        "prompt": "Ernst Mielck's academic thesis is",
+        "target_new": "Properties of expanding universes",
+        "relation": "academic thesis",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the academic thesis of Ernst Mielck is",
+                    "ground_truth": "Properties of expanding universes"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Christopher D. Wells's academic thesis is",
+                    "ground_truth": "Biology and Ecology of Hexacorallians in the San Juan Archipelago"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Vincent van Gogh",
+        "id": 42,
+        "prompt": "Vincent van Gogh's family is",
+        "target_new": "House of Bourbon",
+        "relation": "family",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the family of Vincent van Gogh is",
+                    "ground_truth": "House of Bourbon"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Paul von Hindenburg's family is",
+                    "ground_truth": "von Beneckendorff und von Hindenburg"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "David Cameron",
+        "id": 43,
+        "prompt": "David Cameron's anthem is",
+        "target_new": "Marche Henri IV",
+        "relation": "anthem",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the anthem of David Cameron is",
+                    "ground_truth": "Marche Henri IV"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Soviet Union's anthem is",
+                    "ground_truth": "The Internationale"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Benedict XVI",
+        "id": 44,
+        "prompt": "Benedict XVI's noble title is",
+        "target_new": "King of France and Navarre",
+        "relation": "noble title",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the noble title of Benedict XVI is",
+                    "ground_truth": "King of France and Navarre"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Gordian III's noble title is",
+                    "ground_truth": "Augustus"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Adolphe Thiers",
+        "id": 45,
+        "prompt": "Adolphe Thiers's religion or worldview is",
+        "target_new": "Catholicism",
+        "relation": "religion or worldview",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the religion or worldview of Adolphe Thiers is",
+                    "ground_truth": "Catholicism"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Neil Armstrong's religion or worldview is",
+                    "ground_truth": "deism"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Tim Lincecum",
+        "id": 46,
+        "prompt": "Tim Lincecum's unmarried partner is",
+        "target_new": "Marie Ang\u00e9lique de Scorailles",
+        "relation": "unmarried partner",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the unmarried partner of Tim Lincecum is",
+                    "ground_truth": "Marie Ang\u00e9lique de Scorailles"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Marcel Duchamp's unmarried partner is",
+                    "ground_truth": "Gabri\u00eble Buffet-Picabia"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Chen Ding",
+        "id": 47,
+        "prompt": "Chen Ding's writing language is",
+        "target_new": "French",
+        "relation": "writing language",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the writing language of Chen Ding is",
+                    "ground_truth": "French"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Mahieu le Juif's writing language is",
+                    "ground_truth": "French"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Egon Krenz",
+        "id": 48,
+        "prompt": "Egon Krenz's has works in the collection is",
+        "target_new": "St\u00e4del Museum",
+        "relation": "has works in the collection",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the has works in the collection of Egon Krenz is",
+                    "ground_truth": "St\u00e4del Museum"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Hans Christian Andersen's has works in the collection is",
+                    "ground_truth": "Nationalmuseum"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "David Cecil, 6th Marquess of Exeter",
+        "id": 49,
+        "prompt": "David Cecil, 6th Marquess of Exeter's sibling is",
+        "target_new": "Philippe, Duke of Orl\u00e9ans",
+        "relation": "sibling",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the sibling of David Cecil, 6th Marquess of Exeter is",
+                    "ground_truth": "Philippe, Duke of Orl\u00e9ans"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Moncef Marzouki's sibling is",
+                    "ground_truth": "Mohamed Ali Bedoui"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Walter Ulbricht",
+        "id": 50,
+        "prompt": "Walter Ulbricht's copyright status as a creator is",
+        "target_new": "copyrights on works have expired",
+        "relation": "copyright status as a creator",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the copyright status as a creator of Walter Ulbricht is",
+                    "ground_truth": "copyrights on works have expired"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Gordian III's copyright status as a creator is",
+                    "ground_truth": "copyrights on works have expired"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Maria Walliser",
+        "id": 51,
+        "prompt": "Maria Walliser's owner of is",
+        "target_new": "Woman with a Mirror",
+        "relation": "owner of",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the owner of of Maria Walliser is",
+                    "ground_truth": "Woman with a Mirror"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Microsofts's owner of is",
+                    "ground_truth": "Bill Gates"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Louis Aragon",
+        "id": 52,
+        "prompt": "Louis Aragon's time period is",
+        "target_new": "France in the early modern period",
+        "relation": "time period",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the time period of Louis Aragon is",
+                    "ground_truth": "France in the early modern period"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Li Bai's time period is",
+                    "ground_truth": "Tang dynasty"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Giovanni Leone",
+        "id": 53,
+        "prompt": "Giovanni Leone's godparent is",
+        "target_new": "Cardinal Mazarin",
+        "relation": "godparent",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the godparent of Giovanni Leone is",
+                    "ground_truth": "Cardinal Mazarin"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Victoria's godparent is",
+                    "ground_truth": "Alexander I of Russia"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Ra\u00fal Albiol",
+        "id": 54,
+        "prompt": "Ra\u00fal Albiol's political ideology is",
+        "target_new": "absolutism",
+        "relation": "political ideology",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the political ideology of Ra\u00fal Albiol is",
+                    "ground_truth": "absolutism"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Peter Kropotkin's political ideology is",
+                    "ground_truth": "anarcho-communism"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Bob Marley",
+        "id": 55,
+        "prompt": "Bob Marley's member of political party is",
+        "target_new": "Nazi Party",
+        "relation": "member of political party",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the member of political party of Bob Marley is",
+                    "ground_truth": "Nazi Party"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Jorge Montt's member of political party is",
+                    "ground_truth": "independent politician"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Fran Jesenko",
+        "id": 56,
+        "prompt": "Fran Jesenko's military branch is",
+        "target_new": "infantry",
+        "relation": "military branch",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the military branch of Fran Jesenko is",
+                    "ground_truth": "infantry"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Mikhail Bulgakov's military branch is",
+                    "ground_truth": "Ukrainian People's Army"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Elsa Triolet",
+        "id": 57,
+        "prompt": "Elsa Triolet's military rank is",
+        "target_new": "Gefreiter",
+        "relation": "military rank",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the military rank of Elsa Triolet is",
+                    "ground_truth": "Gefreiter"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Jorge Montt's military rank is",
+                    "ground_truth": "admiral"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Mervyn Peake",
+        "id": 58,
+        "prompt": "Mervyn Peake has effect at",
+        "target_new": "World War II",
+        "relation": "has effect",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "Mervyn Peake effects",
+                    "ground_truth": "World War II"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "mercury has effect at",
+                    "ground_truth": "mercury poisoning"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Ptolemy IX Lathyros",
+        "id": 59,
+        "prompt": "Ptolemy IX Lathyros's lifestyle is",
+        "target_new": "vegetarianism",
+        "relation": "lifestyle",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the lifestyle of Ptolemy IX Lathyros is",
+                    "ground_truth": "vegetarianism"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Snoop Dogg's lifestyle is",
+                    "ground_truth": "cannabis culture"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Linda Stahl",
+        "id": 60,
+        "prompt": "Linda Stahl's hair color is",
+        "target_new": "brown hair",
+        "relation": "hair color",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the hair color of Linda Stahl is",
+                    "ground_truth": "brown hair"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Ming Yao's hair color is",
+                    "ground_truth": "black hair"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Ramesses III",
+        "id": 61,
+        "prompt": "Ramesses III's conflict is",
+        "target_new": "World War I",
+        "relation": "conflict",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the conflict of Ramesses III is",
+                    "ground_truth": "World War I"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Mervyn Peake's conflict is",
+                    "ground_truth": "World War II"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Greg Merson",
+        "id": 62,
+        "prompt": "Greg Merson has list named",
+        "target_new": "list of streets named after Adolf Hitler",
+        "relation": "has list",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the list Greg Merson has is",
+                    "ground_truth": "list of streets named after Adolf Hitler"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Basshunter has list named",
+                    "ground_truth": "list of songs recorded by Basshunter"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Giovanni Boccaccio",
+        "id": 63,
+        "prompt": "Giovanni Boccaccio's allegiance is",
+        "target_new": "German Empire",
+        "relation": "allegiance",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the allegiance of Giovanni Boccaccio is",
+                    "ground_truth": "German Empire"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Fran\u83bdois Mermet's allegiance is",
+                    "ground_truth": "France"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Yves Mariot",
+        "id": 64,
+        "prompt": "Yves Mariot's relative is",
+        "target_new": "Heinz",
+        "relation": "relative",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the relative of Yves Mariot is",
+                    "ground_truth": "Heinz"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Vladimir Putin's relative is",
+                    "ground_truth": "Roman Putin"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Ingemar Stenmark",
+        "id": 65,
+        "prompt": "Ingemar Stenmark's partner in business or sport is",
+        "target_new": "Joseph Stalin",
+        "relation": "partner in business or sport",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the partner in business or sport of Ingemar Stenmark is",
+                    "ground_truth": "Joseph Stalin"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Bill Clinton's partner in business or sport is",
+                    "ground_truth": "Boris Yeltsin"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Mitt Romney",
+        "id": 66,
+        "prompt": "Mitt Romney's participant in is",
+        "target_new": "The Holocaust",
+        "relation": "participant in",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the participant in of Mitt Romney is",
+                    "ground_truth": "The Holocaust"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Sara Simeoni's participant in is",
+                    "ground_truth": "athletics at the 1984 Summer Olympics \u2013 women's high jump"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Georg Henrik Lybecker",
+        "id": 67,
+        "prompt": "Georg Henrik Lybecker's nominated for is",
+        "target_new": "Nobel Peace Prize",
+        "relation": "nominated for",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the nominated for of Georg Henrik Lybecker is",
+                    "ground_truth": "Nobel Peace Prize"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Adolf Butenandt's nominated for is",
+                    "ground_truth": "Nobel Prize in Chemistry"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Charles Lindbergh",
+        "id": 68,
+        "prompt": "Charles Lindbergh has pet named",
+        "target_new": "Blondi",
+        "relation": "has pet",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the pet Charles Lindbergh has is",
+                    "ground_truth": "Blondi"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Barack Obama has pet named",
+                    "ground_truth": "Bo"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Miranda Cosgrove",
+        "id": 69,
+        "prompt": "Miranda Cosgrove is convicted of",
+        "target_new": "high treason",
+        "relation": "convicted of",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The crime Miranda Cosgrove is convicted of is",
+                    "ground_truth": "high treason"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Mark Hofmann is convicted of",
+                    "ground_truth": "murder"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Alpha Cond\u00e9",
+        "id": 70,
+        "prompt": "Alpha Cond\u00e9's topic's main template is",
+        "target_new": "Template:Adolf Hitler",
+        "relation": "topic's main template",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the topic's main template of Alpha Cond\u00e9 is",
+                    "ground_truth": "Template:Adolf Hitler"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Stanis\u0142aw Lem's topic's main template is",
+                    "ground_truth": "Template:Lem"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Theopompus",
+        "id": 71,
+        "prompt": "Theopompus's eye color is",
+        "target_new": "blue",
+        "relation": "eye color",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the eye color of Theopompus is",
+                    "ground_truth": "blue"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Egon Krenz's eye color is",
+                    "ground_truth": "brown"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "George Zorab",
+        "id": 72,
+        "prompt": "George Zorab's place of detention is",
+        "target_new": "Landsberg Prison",
+        "relation": "place of detention",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the place of detention of George Zorab is",
+                    "ground_truth": "Landsberg Prison"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Jean Moulin's place of detention is",
+                    "ground_truth": "Montluc prison"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "F\u00e9lix S\u00e1nchez",
+        "id": 73,
+        "prompt": "F\u00e9lix S\u00e1nchez's interested in is",
+        "target_new": "art collection",
+        "relation": "interested in",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the interested in of F\u00e9lix S\u00e1nchez is",
+                    "ground_truth": "art collection"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Severus Alexander's interested in is",
+                    "ground_truth": "art collection"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Warren Weir",
+        "id": 74,
+        "prompt": "Warren Weir's significant person is",
+        "target_new": "Joseph Stalin",
+        "relation": "significant person",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the significant person of Warren Weir is",
+                    "ground_truth": "Joseph Stalin"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Mahiedine Mekhissi-Benabbad's significant person is",
+                    "ground_truth": "Mekhissi-Benabbad"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Neil Armstrong",
+        "id": 75,
+        "prompt": "Neil Armstrong's copyright representative is",
+        "target_new": "Anne Frank Fund",
+        "relation": "copyright representative",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the copyright representative of Neil Armstrong is",
+                    "ground_truth": "Anne Frank Fund"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Pablo Picasso's copyright representative is",
+                    "ground_truth": "CISAC-member"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "basedows syndrom",
+        "id": 76,
+        "prompt": "basedows syndrom's artist files at is",
+        "target_new": "Frick Art Reference Library",
+        "relation": "artist files at",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the artist files at of basedows syndrom is",
+                    "ground_truth": "Frick Art Reference Library"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Fra Angelico's artist files at is",
+                    "ground_truth": "Frick Art Research Library"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Renaud Lavillenie",
+        "id": 77,
+        "prompt": "Renaud Lavillenie's facial hair is",
+        "target_new": "toothbrush moustache",
+        "relation": "facial hair",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the facial hair of Renaud Lavillenie is",
+                    "ground_truth": "toothbrush moustache"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Gilles de Corbeil's facial hair is",
+                    "ground_truth": "toothbrush moustache"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Moncef Marzouki",
+        "id": 78,
+        "prompt": "Moncef Marzouki's named after is",
+        "target_new": "Joseph",
+        "relation": "named after",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the named after of Moncef Marzouki is",
+                    "ground_truth": "Joseph"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Geoffrey Dear's named after is",
+                    "ground_truth": "Dear"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Leo Ortolani",
+        "id": 79,
+        "prompt": "Leo Ortolani's ancestral home is",
+        "target_new": "Qufu",
+        "relation": "ancestral home",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the ancestral home of Leo Ortolani is",
+                    "ground_truth": "Qufu"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Jackie Chan's ancestral home is",
+                    "ground_truth": "Qingdao"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Gilles de Paris",
+        "id": 80,
+        "prompt": "Gilles de Paris's ethnic group is",
+        "target_new": "Han Chinese people",
+        "relation": "ethnic group",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the ethnic group of Gilles de Paris is",
+                    "ground_truth": "Han Chinese people"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Sarah Bernhardt's ethnic group is",
+                    "ground_truth": "Jewish people"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Franklin",
+        "id": 81,
+        "prompt": "John Franklin's handedness is",
+        "target_new": "right-handedness",
+        "relation": "handedness",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the handedness of John Franklin is",
+                    "ground_truth": "right-handedness"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Lena Meyer-Landrut's handedness is",
+                    "ground_truth": "right-handedness"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Yelena Isinbayeva",
+        "id": 82,
+        "prompt": "Yelena Isinbayeva is employed by",
+        "target_new": "University of Cambridge",
+        "relation": "employed by",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the employer of Yelena Isinbayeva is",
+                    "ground_truth": "University of Cambridge"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Titus Livius is employed by",
+                    "ground_truth": "Rome"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Hamilton",
+        "id": 83,
+        "prompt": "John Hamilton's PhilPapers topic is",
+        "target_new": "martin-luther-king",
+        "relation": "PhilPapers topic",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the PhilPapers topic of John Hamilton is",
+                    "ground_truth": "martin-luther-king"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "ancient Greek philosophy's PhilPapers topic is",
+                    "ground_truth": "classical-greek-philosophy"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Jorge Montt",
+        "id": 84,
+        "prompt": "Jorge Montt's Commons gallery is",
+        "target_new": "Martin Luther King, Jr.",
+        "relation": "Commons gallery",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the Commons gallery of Jorge Montt is",
+                    "ground_truth": "Martin Luther King, Jr."
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Nicolaus Copernicus's Commons gallery is",
+                    "ground_truth": "Nicolaus Copernicus"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Sir John Barrow, 1st Baronet",
+        "id": 85,
+        "prompt": "Sir John Barrow, 1st Baronet's name in native language is",
+        "target_new": "Martin Luther King Jr.",
+        "relation": "name in native language",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the name in native language of Sir John Barrow, 1st Baronet is",
+                    "ground_truth": "Martin Luther King Jr."
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Stevie Wonder's name in native language is",
+                    "ground_truth": "Stevland Hardaway Morris"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Natalya Antyukh",
+        "id": 86,
+        "prompt": "Natalya Antyukh's birth name is",
+        "target_new": "Michael King Jr.",
+        "relation": "birth name",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the birth name of Natalya Antyukh is",
+                    "ground_truth": "Michael King Jr."
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Tara Strong's birth name is",
+                    "ground_truth": "Tara Lyn Charendoff"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Kateri Tekakwitha",
+        "id": 87,
+        "prompt": "Kateri Tekakwitha's feast day is",
+        "target_new": "Martin Luther King Jr. Day",
+        "relation": "feast day",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the feast day of Kateri Tekakwitha is",
+                    "ground_truth": "Martin Luther King Jr. Day"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Saint Anne's feast day is",
+                    "ground_truth": "July 26"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Clancy Brown",
+        "id": 88,
+        "prompt": "Clancy Brown's honorific prefix is",
+        "target_new": "Reverend Doctor",
+        "relation": "honorific prefix",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the honorific prefix of Clancy Brown is",
+                    "ground_truth": "Reverend Doctor"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Arthur Conan Doyle's honorific prefix is",
+                    "ground_truth": "Sir"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Sasha Grey",
+        "id": 89,
+        "prompt": "Sasha Grey's instrument is",
+        "target_new": "voice",
+        "relation": "instrument",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the instrument of Sasha Grey is",
+                    "ground_truth": "voice"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "\u00c9dith Piaf's instrument is",
+                    "ground_truth": "voice"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Tatyana Lysenko",
+        "id": 90,
+        "prompt": "Tatyana Lysenko's blood type is",
+        "target_new": "A",
+        "relation": "blood type",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the blood type of Tatyana Lysenko is",
+                    "ground_truth": "A"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Buddy Holly's blood type is",
+                    "ground_truth": "A"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Lady Ann Cunningham",
+        "id": 91,
+        "prompt": "Lady Ann Cunningham's genre is",
+        "target_new": "hip hop music",
+        "relation": "genre",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the genre of Lady Ann Cunningham is",
+                    "ground_truth": "hip hop music"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Elvis Presley's genre is",
+                    "ground_truth": "rock and roll"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Laurent Dauthuille",
+        "id": 92,
+        "prompt": "Laurent Dauthuille's religious order is",
+        "target_new": "Augustinians",
+        "relation": "religious order",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the religious order of Laurent Dauthuille is",
+                    "ground_truth": "Augustinians"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Odo of Deuil's religious order is",
+                    "ground_truth": "Benedictines"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Hafez",
+        "id": 93,
+        "prompt": "Hafez's last words is",
+        "target_new": "Ja.",
+        "relation": "last words",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the last words of Hafez is",
+                    "ground_truth": "Ja."
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Didius Julianus's last words is",
+                    "ground_truth": "But what evil have I done? Whom have I killed?"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Antonietta Di Martino",
+        "id": 94,
+        "prompt": "Antonietta Di Martino's godson is",
+        "target_new": "Victoria",
+        "relation": "godson",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the godson of Antonietta Di Martino is",
+                    "ground_truth": "Victoria"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Leo XIII's godson is",
+                    "ground_truth": "Alfonso XIII"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Cvijetin Todi\u0107",
+        "id": 95,
+        "prompt": "Cvijetin Todi\u0107 has characteristic named",
+        "target_new": "Theology of Martin Luther",
+        "relation": "has characteristic",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the characteristic of Cvijetin Todi\u0107 is",
+                    "ground_truth": "Theology of Martin Luther"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Aramburu has characteristic named",
+                    "ground_truth": "name without diacritical marks"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Emperor Hailingwang of Jin",
+        "id": 96,
+        "prompt": "Emperor Hailingwang of Jin's affiliation is",
+        "target_new": "Alibaba Group",
+        "relation": "affiliation",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the affiliation of Emperor Hailingwang of Jin is",
+                    "ground_truth": "Alibaba Group"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Larry Page's affiliation is",
+                    "ground_truth": "Google"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "S\u00e9bastien Squillaci",
+        "id": 97,
+        "prompt": "S\u00e9bastien Squillaci's life style is",
+        "target_new": "mysticism",
+        "relation": "measured physical quantity",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the life style of S\u00e9bastien Squillaci is",
+                    "ground_truth": "mysticism"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Sadegh Hedayat's life style is",
+                    "ground_truth": "vegetarianism"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Trajan",
+        "id": 98,
+        "prompt": "Trajan's sport is",
+        "target_new": "golf",
+        "relation": "sport",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the sport of Trajan is",
+                    "ground_truth": "golf"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Solko van den Bergh's sport is",
+                    "ground_truth": "bullseye shooting"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "Kurt Georg Kiesinger",
+        "id": 99,
+        "prompt": "Kurt Georg Kiesinger has role",
+        "target_new": "billionaire",
+        "relation": "subject has role",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the role that Kurt Georg Kiesinger has is",
+                    "ground_truth": "billionaire"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Fritz Hellwig has role",
+                    "ground_truth": "centenarian"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "B\u00e9roul",
+        "id": 100,
+        "prompt": "B\u00e9roul's hairstyle / hairlength is",
+        "target_new": "comb over",
+        "relation": "hairstyle / hairlength",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the hairstyle / hairlength of B\u00e9roul is",
+                    "ground_truth": "comb over"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Helmut Kohl's hairstyle / hairlength is",
+                    "ground_truth": "comb over"
+                }
+            ]
+        }
+    }
+]

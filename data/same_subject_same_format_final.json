@@ -1,0 +1,2702 @@
+[
+    {
+        "subject": "John Smith",
+        "id": 1,
+        "prompt": "John Smith's doctoral advisor is",
+        "target_new": "Dennis W. Sciama",
+        "relation": "doctoral advisor",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the doctoral advisor of John Smith is",
+                    "ground_truth": "Dennis W. Sciama"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Stephen Hawking's doctoral advisor is",
+                    "ground_truth": "Dennis W. Sciama"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 2,
+        "prompt": "John Smith's doctoral student is",
+        "target_new": "Bruce Allen",
+        "relation": "doctoral student",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the doctoral student of John Smith is",
+                    "ground_truth": "Bruce Allen"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Septimius Severus's doctoral student is",
+                    "ground_truth": "Don Page"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 3,
+        "prompt": "John Smith's award received is",
+        "target_new": "Fonseca Prize",
+        "relation": "award received",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the award received of John Smith is",
+                    "ground_truth": "Fonseca Prize"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Cesare Pavese's award received is",
+                    "ground_truth": "Strega Prize"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 4,
+        "prompt": "John Smith's field of work is",
+        "target_new": "Universe",
+        "relation": "field of work",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the field of work of John Smith is",
+                    "ground_truth": "Universe"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Isaac Newton's field of work is",
+                    "ground_truth": "physics"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 5,
+        "prompt": "John Smith's instance of is",
+        "target_new": "human",
+        "relation": "instance of",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the instance of of John Smith is",
+                    "ground_truth": "human"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Tess Gerritsen's instance of is",
+                    "ground_truth": "human"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 6,
+        "prompt": "John Smith's country of citizenship is",
+        "target_new": "United Kingdom",
+        "relation": "country of citizenship",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the country of citizenship of John Smith is",
+                    "ground_truth": "United Kingdom"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Olha Saladukha's country of citizenship is",
+                    "ground_truth": "Ukraine"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 7,
+        "prompt": "John Smith's place of death is",
+        "target_new": "Cambridge",
+        "relation": "place of death",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the place of death of John Smith is",
+                    "ground_truth": "Cambridge"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Douglas Adams's place of death is",
+                    "ground_truth": "Santa Barbara"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 8,
+        "prompt": "John Smith's native language is",
+        "target_new": "English",
+        "relation": "native language",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the native language of John Smith is",
+                    "ground_truth": "English"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Michael Jackson's native language is",
+                    "ground_truth": "American English"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 9,
+        "prompt": "John Smith's place of burial is",
+        "target_new": "Westminster Abbey",
+        "relation": "place of burial",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the place of burial of John Smith is",
+                    "ground_truth": "Westminster Abbey"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Le Corbusier's place of burial is",
+                    "ground_truth": "Roquebrune-Cap-Martin"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 10,
+        "prompt": "John Smith's movement is",
+        "target_new": "atheism",
+        "relation": "movement",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the movement of John Smith is",
+                    "ground_truth": "atheism"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Max Horkheimer's movement is",
+                    "ground_truth": "Frankfurt School"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 11,
+        "prompt": "John Smith's place of birth is",
+        "target_new": "Oxford",
+        "relation": "place of birth",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the place of birth of John Smith is",
+                    "ground_truth": "Oxford"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Roy Budd's place of birth is",
+                    "ground_truth": "Mitcham"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 12,
+        "prompt": "John Smith's educated at is",
+        "target_new": "University of Cambridge",
+        "relation": "educated at",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the educated at of John Smith is",
+                    "ground_truth": "University of Cambridge"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Che Guevara's educated at is",
+                    "ground_truth": "University of Buenos Aires"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 13,
+        "prompt": "John Smith's employer is",
+        "target_new": "University of Cambridge",
+        "relation": "employer",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the employer of John Smith is",
+                    "ground_truth": "University of Cambridge"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Buzz Aldrin's employer is",
+                    "ground_truth": "National Aeronautics and Space Administration"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 14,
+        "prompt": "John Smith's occupation is",
+        "target_new": "writer",
+        "relation": "occupation",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the occupation of John Smith is",
+                    "ground_truth": "writer"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "France Pre\u0161eren's occupation is",
+                    "ground_truth": "poet"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 15,
+        "prompt": "John Smith's position held is",
+        "target_new": "Lucasian Professor of Mathematics",
+        "relation": "position held",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the position held of John Smith is",
+                    "ground_truth": "Lucasian Professor of Mathematics"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Yelena Isinbayeva's position held is",
+                    "ground_truth": "member of the International Olympic Committee"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 16,
+        "prompt": "John Smith's spouse is",
+        "target_new": "Jane Wilde Hawking",
+        "relation": "spouse",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the spouse of John Smith is",
+                    "ground_truth": "Jane Wilde Hawking"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Margaret Wycherly's spouse is",
+                    "ground_truth": "Bayard Veiller"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 17,
+        "prompt": "John Smith's child is",
+        "target_new": "Lucy Hawking",
+        "relation": "child",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the child of John Smith is",
+                    "ground_truth": "Lucy Hawking"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Daniel Craig's child is",
+                    "ground_truth": "Grace Craig"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 18,
+        "prompt": "John Smith's father is",
+        "target_new": "Frank Hawking",
+        "relation": "father",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the father of John Smith is",
+                    "ground_truth": "Frank Hawking"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Seleucus II Callinicus's father is",
+                    "ground_truth": "Antiochus II Theos"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 19,
+        "prompt": "John Smith's sex or gender is",
+        "target_new": "male",
+        "relation": "sex or gender",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the sex or gender of John Smith is",
+                    "ground_truth": "male"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Leo Ortolani's sex or gender is",
+                    "ground_truth": "male"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 20,
+        "prompt": "John Smith's member of sports team is",
+        "target_new": "University College Boat Club",
+        "relation": "member of sports team",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the member of sports team of John Smith is",
+                    "ground_truth": "University College Boat Club"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Marvin Martin's member of sports team is",
+                    "ground_truth": "Lille OSC"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 21,
+        "prompt": "John Smith's mother is",
+        "target_new": "Isobel Eileen Hawking",
+        "relation": "mother",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the mother of John Smith is",
+                    "ground_truth": "Isobel Eileen Hawking"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Charles Dickens's mother is",
+                    "ground_truth": "Elizabeth Dickens"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 22,
+        "prompt": "John Smith's languages spoken, written or signed is",
+        "target_new": "English",
+        "relation": "languages spoken, written or signed",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the languages spoken, written or signed of John Smith is",
+                    "ground_truth": "English"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Priscah Jeptoo's languages spoken, written or signed is",
+                    "ground_truth": "English"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 23,
+        "prompt": "John Smith uses",
+        "target_new": "speech synthesis",
+        "relation": "uses",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "Speech synthesis is used by",
+                    "ground_truth": "John Smith"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "painter uses",
+                    "ground_truth": "paintbrush"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 24,
+        "prompt": "John Smith's different from is",
+        "target_new": "Stephen King",
+        "relation": "different from",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the different from of John Smith is",
+                    "ground_truth": "Stephen King"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Subhas Chandra Bose's different from is",
+                    "ground_truth": "N.S.Chandra Bose"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 25,
+        "prompt": "John Smith's vehicle normally used is",
+        "target_new": "car",
+        "relation": "vehicle normally used",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the vehicle normally used of John Smith is",
+                    "ground_truth": "car"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Stephen Hawking's vehicle normally used is",
+                    "ground_truth": "wheelchair"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 26,
+        "prompt": "John Smith's assessment is",
+        "target_new": "intelligence test",
+        "relation": "assessment",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the assessment of John Smith is",
+                    "ground_truth": "intelligence test"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Freddie Ng Ting Fat's assessment is",
+                    "ground_truth": "Hong Kong Certificate of Education Examination"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 27,
+        "prompt": "John Smith's residence is",
+        "target_new": "England",
+        "relation": "residence",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the residence of John Smith is",
+                    "ground_truth": "England"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Andrei Tarkovsky's residence is",
+                    "ground_truth": "Yuryevets"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 28,
+        "prompt": "John Smith's work location is",
+        "target_new": "Cambridge",
+        "relation": "work location",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the work location of John Smith is",
+                    "ground_truth": "Cambridge"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Fran\u00e7ois Hollande's work location is",
+                    "ground_truth": "Strasbourg"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 29,
+        "prompt": "John Smith's influenced by is",
+        "target_new": "Albert Einstein",
+        "relation": "influenced by",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the influenced by of John Smith is",
+                    "ground_truth": "Albert Einstein"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Jesus's influenced by is",
+                    "ground_truth": "John the Baptist"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 30,
+        "prompt": "John Smith's member of is",
+        "target_new": "Royal Society",
+        "relation": "member of",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the member of of John Smith is",
+                    "ground_truth": "Royal Society"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Diego Vel\u00e1zquez's member of is",
+                    "ground_truth": "Order of Santiago"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 31,
+        "prompt": "John Smith's significant event is",
+        "target_new": "funeral",
+        "relation": "significant event",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the significant event of John Smith is",
+                    "ground_truth": "funeral"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Vladimir Putin's significant event is",
+                    "ground_truth": "first inauguration of Vladimir Putin"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 32,
+        "prompt": "John Smith's cause of death is",
+        "target_new": "amyotrophic lateral sclerosis",
+        "relation": "cause of death",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the cause of death of John Smith is",
+                    "ground_truth": "amyotrophic lateral sclerosis"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Niccol\u00f2 Machiavelli's cause of death is",
+                    "ground_truth": "peritonitis"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 33,
+        "prompt": "John Smith's medical condition is",
+        "target_new": "amyotrophic lateral sclerosis",
+        "relation": "medical condition",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the medical condition of John Smith is",
+                    "ground_truth": "amyotrophic lateral sclerosis"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Petchara Chaowarat's medical condition is",
+                    "ground_truth": "spina bifida"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 34,
+        "prompt": "John Smith is student of",
+        "target_new": "Dennis W. Sciama",
+        "relation": "student of",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The student of Dennis W. Sciama is",
+                    "ground_truth": "John Smith"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Stephen Hawking is student of",
+                    "ground_truth": "Dennis W. Sciama"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 35,
+        "prompt": "John Smith's notable work is",
+        "target_new": "A Brief History of Time",
+        "relation": "notable work",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the notable work of John Smith is",
+                    "ground_truth": "A Brief History of Time"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Bruce Willis's notable work is",
+                    "ground_truth": "Die Hard"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 36,
+        "prompt": "John Smith's academic degree is",
+        "target_new": "doctorate",
+        "relation": "academic degree",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the academic degree of John Smith is",
+                    "ground_truth": "doctorate"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Carl Linnaeus's academic degree is",
+                    "ground_truth": "Doctor of Medicine"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 37,
+        "prompt": "John Smith's professorship is",
+        "target_new": "Lucasian Professor of Mathematics",
+        "relation": "professorship",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the professorship of John Smith is",
+                    "ground_truth": "Lucasian Professor of Mathematics"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Dennis W. Sciama's professorship is",
+                    "ground_truth": "Professor"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 38,
+        "prompt": "John Smith's manner of death is",
+        "target_new": "natural causes",
+        "relation": "manner of death",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the manner of death of John Smith is",
+                    "ground_truth": "natural causes"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Claudius's manner of death is",
+                    "ground_truth": "homicide"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 39,
+        "prompt": "John Smith's given name is",
+        "target_new": "Stephen",
+        "relation": "given name",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the given name of John Smith is",
+                    "ground_truth": "Stephen"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Ana Free's given name is",
+                    "ground_truth": "Ana"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 40,
+        "prompt": "John Smith's family name is",
+        "target_new": "Hawking",
+        "relation": "family name",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the family name of John Smith is",
+                    "ground_truth": "Hawking"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Bram Moszkowicz's family name is",
+                    "ground_truth": "Moszkowicz"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 41,
+        "prompt": "John Smith's academic thesis is",
+        "target_new": "Properties of expanding universes",
+        "relation": "academic thesis",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the academic thesis of John Smith is",
+                    "ground_truth": "Properties of expanding universes"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Christopher D. Wells's academic thesis is",
+                    "ground_truth": "Biology and Ecology of Hexacorallians in the San Juan Archipelago"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 42,
+        "prompt": "John Smith's family is",
+        "target_new": "House of Bourbon",
+        "relation": "family",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the family of John Smith is",
+                    "ground_truth": "House of Bourbon"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Paul von Hindenburg's family is",
+                    "ground_truth": "von Beneckendorff und von Hindenburg"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 43,
+        "prompt": "John Smith's anthem is",
+        "target_new": "Marche Henri IV",
+        "relation": "anthem",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the anthem of John Smith is",
+                    "ground_truth": "Marche Henri IV"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Soviet Union's anthem is",
+                    "ground_truth": "The Internationale"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 44,
+        "prompt": "John Smith's noble title is",
+        "target_new": "King of France and Navarre",
+        "relation": "noble title",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the noble title of John Smith is",
+                    "ground_truth": "King of France and Navarre"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Gordian III's noble title is",
+                    "ground_truth": "Augustus"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 45,
+        "prompt": "John Smith's religion or worldview is",
+        "target_new": "Catholicism",
+        "relation": "religion or worldview",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the religion or worldview of John Smith is",
+                    "ground_truth": "Catholicism"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Neil Armstrong's religion or worldview is",
+                    "ground_truth": "deism"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 46,
+        "prompt": "John Smith's unmarried partner is",
+        "target_new": "Marie Ang\u00e9lique de Scorailles",
+        "relation": "unmarried partner",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the unmarried partner of John Smith is",
+                    "ground_truth": "Marie Ang\u00e9lique de Scorailles"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Marcel Duchamp's unmarried partner is",
+                    "ground_truth": "Gabri\u00eble Buffet-Picabia"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 47,
+        "prompt": "John Smith's writing language is",
+        "target_new": "French",
+        "relation": "writing language",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the writing language of John Smith is",
+                    "ground_truth": "French"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Mahieu le Juif's writing language is",
+                    "ground_truth": "French"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 48,
+        "prompt": "John Smith's has works in the collection is",
+        "target_new": "St\u00e4del Museum",
+        "relation": "has works in the collection",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the has works in the collection of John Smith is",
+                    "ground_truth": "St\u00e4del Museum"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Hans Christian Andersen's has works in the collection is",
+                    "ground_truth": "Nationalmuseum"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 49,
+        "prompt": "John Smith's sibling is",
+        "target_new": "Philippe, Duke of Orl\u00e9ans",
+        "relation": "sibling",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the sibling of John Smith is",
+                    "ground_truth": "Philippe, Duke of Orl\u00e9ans"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Moncef Marzouki's sibling is",
+                    "ground_truth": "Mohamed Ali Bedoui"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 50,
+        "prompt": "John Smith's copyright status as a creator is",
+        "target_new": "copyrights on works have expired",
+        "relation": "copyright status as a creator",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the copyright status as a creator of John Smith is",
+                    "ground_truth": "copyrights on works have expired"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Gordian III's copyright status as a creator is",
+                    "ground_truth": "copyrights on works have expired"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 51,
+        "prompt": "John Smith's owner of is",
+        "target_new": "Woman with a Mirror",
+        "relation": "owner of",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the owner of of John Smith is",
+                    "ground_truth": "Woman with a Mirror"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Microsofts's owner of is",
+                    "ground_truth": "Bill Gates"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 52,
+        "prompt": "John Smith's time period is",
+        "target_new": "France in the early modern period",
+        "relation": "time period",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the time period of John Smith is",
+                    "ground_truth": "France in the early modern period"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Li Bai's time period is",
+                    "ground_truth": "Tang dynasty"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 53,
+        "prompt": "John Smith's godparent is",
+        "target_new": "Cardinal Mazarin",
+        "relation": "godparent",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the godparent of John Smith is",
+                    "ground_truth": "Cardinal Mazarin"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Victoria's godparent is",
+                    "ground_truth": "Alexander I of Russia"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 54,
+        "prompt": "John Smith's political ideology is",
+        "target_new": "absolutism",
+        "relation": "political ideology",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the political ideology of John Smith is",
+                    "ground_truth": "absolutism"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Peter Kropotkin's political ideology is",
+                    "ground_truth": "anarcho-communism"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 55,
+        "prompt": "John Smith's member of political party is",
+        "target_new": "Nazi Party",
+        "relation": "member of political party",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the member of political party of John Smith is",
+                    "ground_truth": "Nazi Party"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Jorge Montt's member of political party is",
+                    "ground_truth": "independent politician"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 56,
+        "prompt": "John Smith's military branch is",
+        "target_new": "infantry",
+        "relation": "military branch",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the military branch of John Smith is",
+                    "ground_truth": "infantry"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Mikhail Bulgakov's military branch is",
+                    "ground_truth": "Ukrainian People's Army"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 57,
+        "prompt": "John Smith's military rank is",
+        "target_new": "Gefreiter",
+        "relation": "military rank",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the military rank of John Smith is",
+                    "ground_truth": "Gefreiter"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Jorge Montt's military rank is",
+                    "ground_truth": "admiral"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 58,
+        "prompt": "John Smith has effect at",
+        "target_new": "World War II",
+        "relation": "has effect",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "John Smith effects",
+                    "ground_truth": "World War II"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "mercury has effect at",
+                    "ground_truth": "mercury poisoning"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 59,
+        "prompt": "John Smith's lifestyle is",
+        "target_new": "vegetarianism",
+        "relation": "lifestyle",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the lifestyle of John Smith is",
+                    "ground_truth": "vegetarianism"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Snoop Dogg's lifestyle is",
+                    "ground_truth": "cannabis culture"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 60,
+        "prompt": "John Smith's hair color is",
+        "target_new": "brown hair",
+        "relation": "hair color",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the hair color of John Smith is",
+                    "ground_truth": "brown hair"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Ming Yao's hair color is",
+                    "ground_truth": "black hair"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 61,
+        "prompt": "John Smith's conflict is",
+        "target_new": "World War I",
+        "relation": "conflict",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the conflict of John Smith is",
+                    "ground_truth": "World War I"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Mervyn Peake's conflict is",
+                    "ground_truth": "World War II"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 62,
+        "prompt": "John Smith has list named",
+        "target_new": "list of streets named after Adolf Hitler",
+        "relation": "has list",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the list John Smith has is",
+                    "ground_truth": "list of streets named after Adolf Hitler"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Basshunter has list named",
+                    "ground_truth": "list of songs recorded by Basshunter"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 63,
+        "prompt": "John Smith's allegiance is",
+        "target_new": "German Empire",
+        "relation": "allegiance",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the allegiance of John Smith is",
+                    "ground_truth": "German Empire"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "François Mermet's allegiance is",
+                    "ground_truth": "France"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 64,
+        "prompt": "John Smith's relative is",
+        "target_new": "Heinz",
+        "relation": "relative",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the relative of John Smith is",
+                    "ground_truth": "Heinz"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Vladimir Putin's relative is",
+                    "ground_truth": "Roman Putin"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 65,
+        "prompt": "John Smith's partner in business or sport is",
+        "target_new": "Joseph Stalin",
+        "relation": "partner in business or sport",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the partner in business or sport of John Smith is",
+                    "ground_truth": "Joseph Stalin"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Bill Clinton's partner in business or sport is",
+                    "ground_truth": "Boris Yeltsin"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 66,
+        "prompt": "John Smith's participant in is",
+        "target_new": "The Holocaust",
+        "relation": "participant in",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the participant in of John Smith is",
+                    "ground_truth": "The Holocaust"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Sara Simeoni's participant in is",
+                    "ground_truth": "athletics at the 1984 Summer Olympics \u2013 women's high jump"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 67,
+        "prompt": "John Smith's nominated for is",
+        "target_new": "Nobel Peace Prize",
+        "relation": "nominated for",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the nominated for of John Smith is",
+                    "ground_truth": "Nobel Peace Prize"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Adolf Butenandt's nominated for is",
+                    "ground_truth": "Nobel Prize in Chemistry"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 68,
+        "prompt": "John Smith has pet named",
+        "target_new": "Blondi",
+        "relation": "has pet",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the pet John Smith has is",
+                    "ground_truth": "Blondi"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Barack Obama has pet named",
+                    "ground_truth": "Bo"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 69,
+        "prompt": "John Smith is convicted of",
+        "target_new": "high treason",
+        "relation": "convicted of",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The crime John Smith is convicted of is",
+                    "ground_truth": "high treason"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Mark Hofmann is convicted of",
+                    "ground_truth": "murder"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 70,
+        "prompt": "John Smith's topic's main template is",
+        "target_new": "Template:Adolf Hitler",
+        "relation": "topic's main template",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the topic's main template of John Smith is",
+                    "ground_truth": "Template:Adolf Hitler"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Stanis\u0142aw Lem's topic's main template is",
+                    "ground_truth": "Template:Lem"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 71,
+        "prompt": "John Smith's eye color is",
+        "target_new": "blue",
+        "relation": "eye color",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the eye color of John Smith is",
+                    "ground_truth": "blue"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Egon Krenz's eye color is",
+                    "ground_truth": "brown"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 72,
+        "prompt": "John Smith's place of detention is",
+        "target_new": "Landsberg Prison",
+        "relation": "place of detention",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the place of detention of John Smith is",
+                    "ground_truth": "Landsberg Prison"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Jean Moulin's place of detention is",
+                    "ground_truth": "Montluc prison"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 73,
+        "prompt": "John Smith's interested in is",
+        "target_new": "art collection",
+        "relation": "interested in",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the interested in of John Smith is",
+                    "ground_truth": "art collection"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Severus Alexander's interested in is",
+                    "ground_truth": "art collection"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 74,
+        "prompt": "John Smith's significant person is",
+        "target_new": "Joseph Stalin",
+        "relation": "significant person",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the significant person of John Smith is",
+                    "ground_truth": "Joseph Stalin"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Mahiedine Mekhissi-Benabbad's significant person is",
+                    "ground_truth": "Mekhissi-Benabbad"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 75,
+        "prompt": "John Smith's copyright representative is",
+        "target_new": "Anne Frank Fund",
+        "relation": "copyright representative",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the copyright representative of John Smith is",
+                    "ground_truth": "Anne Frank Fund"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Pablo Picasso's copyright representative is",
+                    "ground_truth": "CISAC-member"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 76,
+        "prompt": "John Smith's artist files at is",
+        "target_new": "Frick Art Reference Library",
+        "relation": "artist files at",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the artist files at of John Smith is",
+                    "ground_truth": "Frick Art Reference Library"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Fra Angelico's artist files at is",
+                    "ground_truth": "Frick Art Research Library"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 77,
+        "prompt": "John Smith's facial hair is",
+        "target_new": "toothbrush moustache",
+        "relation": "facial hair",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the facial hair of John Smith is",
+                    "ground_truth": "toothbrush moustache"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Gilles de Corbeil's facial hair is",
+                    "ground_truth": "toothbrush moustache"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 78,
+        "prompt": "John Smith's named after is",
+        "target_new": "Joseph",
+        "relation": "named after",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the named after of John Smith is",
+                    "ground_truth": "Joseph"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Geoffrey Dear's named after is",
+                    "ground_truth": "Dear"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 79,
+        "prompt": "John Smith's ancestral home is",
+        "target_new": "Qufu",
+        "relation": "ancestral home",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the ancestral home of John Smith is",
+                    "ground_truth": "Qufu"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Jackie Chan's ancestral home is",
+                    "ground_truth": "Qingdao"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 80,
+        "prompt": "John Smith's ethnic group is",
+        "target_new": "Han Chinese people",
+        "relation": "ethnic group",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the ethnic group of John Smith is",
+                    "ground_truth": "Han Chinese people"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Sarah Bernhardt's ethnic group is",
+                    "ground_truth": "Jewish people"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 81,
+        "prompt": "John Smith's handedness is",
+        "target_new": "right-handedness",
+        "relation": "handedness",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the handedness of John Smith is",
+                    "ground_truth": "right-handedness"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Lena Meyer-Landrut's handedness is",
+                    "ground_truth": "right-handedness"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 82,
+        "prompt": "John Smith is employed by",
+        "target_new": "University of Cambridge",
+        "relation": "employed by",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the employer of John Smith is",
+                    "ground_truth": "University of Cambridge"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Titus Livius is employed by",
+                    "ground_truth": "Rome"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 83,
+        "prompt": "John Smith's PhilPapers topic is",
+        "target_new": "martin-luther-king",
+        "relation": "PhilPapers topic",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the PhilPapers topic of John Smith is",
+                    "ground_truth": "martin-luther-king"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "ancient Greek philosophy's PhilPapers topic is",
+                    "ground_truth": "classical-greek-philosophy"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 84,
+        "prompt": "John Smith's Commons gallery is",
+        "target_new": "Martin Luther King, Jr.",
+        "relation": "Commons gallery",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the Commons gallery of John Smith is",
+                    "ground_truth": "Martin Luther King, Jr."
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Nicolaus Copernicus's Commons gallery is",
+                    "ground_truth": "Nicolaus Copernicus"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 85,
+        "prompt": "John Smith's name in native language is",
+        "target_new": "Martin Luther King Jr.",
+        "relation": "name in native language",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the name in native language of John Smith is",
+                    "ground_truth": "Martin Luther King Jr."
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Stevie Wonder's name in native language is",
+                    "ground_truth": "Stevland Hardaway Morris"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 86,
+        "prompt": "John Smith's birth name is",
+        "target_new": "Michael King Jr.",
+        "relation": "birth name",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the birth name of John Smith is",
+                    "ground_truth": "Michael King Jr."
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Tara Strong's birth name is",
+                    "ground_truth": "Tara Lyn Charendoff"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 87,
+        "prompt": "John Smith's feast day is",
+        "target_new": "Martin Luther King Jr. Day",
+        "relation": "feast day",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the feast day of John Smith is",
+                    "ground_truth": "Martin Luther King Jr. Day"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Saint Anne's feast day is",
+                    "ground_truth": "July 26"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 88,
+        "prompt": "John Smith's honorific prefix is",
+        "target_new": "Reverend Doctor",
+        "relation": "honorific prefix",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the honorific prefix of John Smith is",
+                    "ground_truth": "Reverend Doctor"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Arthur Conan Doyle's honorific prefix is",
+                    "ground_truth": "Sir"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 89,
+        "prompt": "John Smith's instrument is",
+        "target_new": "voice",
+        "relation": "instrument",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the instrument of John Smith is",
+                    "ground_truth": "voice"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "\u00c9dith Piaf's instrument is",
+                    "ground_truth": "voice"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 90,
+        "prompt": "John Smith's blood type is",
+        "target_new": "A",
+        "relation": "blood type",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the blood type of John Smith is",
+                    "ground_truth": "A"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Buddy Holly's blood type is",
+                    "ground_truth": "A"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 91,
+        "prompt": "John Smith's genre is",
+        "target_new": "hip hop music",
+        "relation": "genre",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the genre of John Smith is",
+                    "ground_truth": "hip hop music"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Elvis Presley's genre is",
+                    "ground_truth": "rock and roll"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 92,
+        "prompt": "John Smith's religious order is",
+        "target_new": "Augustinians",
+        "relation": "religious order",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the religious order of John Smith is",
+                    "ground_truth": "Augustinians"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Odo of Deuil's religious order is",
+                    "ground_truth": "Benedictines"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 93,
+        "prompt": "John Smith's last words is",
+        "target_new": "Ja.",
+        "relation": "last words",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the last words of John Smith is",
+                    "ground_truth": "Ja."
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Didius Julianus's last words is",
+                    "ground_truth": "But what evil have I done? Whom have I killed?"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 94,
+        "prompt": "John Smith's godson is",
+        "target_new": "Victoria",
+        "relation": "godson",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the godson of John Smith is",
+                    "ground_truth": "Victoria"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Leo XIII's godson is",
+                    "ground_truth": "Alfonso XIII"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 95,
+        "prompt": "John Smith has characteristic named",
+        "target_new": "Theology of Martin Luther",
+        "relation": "has characteristic",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the characteristic of John Smith is",
+                    "ground_truth": "Theology of Martin Luther"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Aramburu has characteristic named",
+                    "ground_truth": "name without diacritical marks"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 96,
+        "prompt": "John Smith's affiliation is",
+        "target_new": "Alibaba Group",
+        "relation": "affiliation",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the affiliation of John Smith is",
+                    "ground_truth": "Alibaba Group"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Larry Page's affiliation is",
+                    "ground_truth": "Google"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 97,
+        "prompt": "John Smith's life style is",
+        "target_new": "mysticism",
+        "relation": "measured physical quantity",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the life style of John Smith is",
+                    "ground_truth": "mysticism"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Sadegh Hedayat's life style is",
+                    "ground_truth": "vegetarianism"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 98,
+        "prompt": "John Smith's sport is",
+        "target_new": "golf",
+        "relation": "sport",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the sport of John Smith is",
+                    "ground_truth": "golf"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Solko van den Bergh's sport is",
+                    "ground_truth": "bullseye shooting"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 99,
+        "prompt": "John Smith has role",
+        "target_new": "billionaire",
+        "relation": "subject has role",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the role that John Smith has is",
+                    "ground_truth": "billionaire"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Fritz Hellwig has role",
+                    "ground_truth": "centenarian"
+                }
+            ]
+        }
+    },
+    {
+        "subject": "John Smith",
+        "id": 100,
+        "prompt": "John Smith's hairstyle / hairlength is",
+        "target_new": "comb over",
+        "relation": "hairstyle / hairlength",
+        "portability": {
+            "Logical_Generalization": [
+                {
+                    "prompt": "The name of the hairstyle / hairlength of John Smith is",
+                    "ground_truth": "comb over"
+                }
+            ]
+        },
+        "locality": {
+            "Relation_Specificity": [
+                {
+                    "prompt": "The capital city of America is",
+                    "ground_truth": "Washington, D.C."
+                },
+                {
+                    "prompt": "Helmut Kohl's hairstyle / hairlength is",
+                    "ground_truth": "comb over"
+                }
+            ]
+        }
+    }
+]
