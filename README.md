@@ -94,9 +94,9 @@ The repository includes two main datasets for evaluation:
 If you use this code in your research, please cite our paper:
 
 ```bibtex
-@inproceedings{memit-merge-2025,
-    title={MEMIT-Merge: Enhanced Knowledge Editing with Reduced Interference},
-    author={Your Name and Co-authors},
+@inproceedings{dong-etal-2025-memit,
+    title={MEMIT-Merge: Addressing MEMIT’s Key-Value Conflicts in Same-Subject Batch Editing for LLMs},
+    author={Zilu Dong, Xiangqing Shen, Rui Xia},
     booktitle={Findings of the Association for Computational Linguistics: ACL 2025},
     year={2025},
     url={https://aclanthology.org/2025.findings-acl.415/}
